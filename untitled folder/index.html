@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMF outlook mindmap</title>
+<meta name="claude:search" content="An interactive study map of the IMF World Economic Outlook, October 2026, drawn as a metro diagram with five lines for five study questions. Click a station to open its summary, redrawn charts of the report's figures with explanations, and key terms; below sit a theme summary and extra takeaways. Looks like a transit map with study cards, and prints as a handout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#121417,#eef0f3);--mute:light-dark(#555d6b,#a0a8b6);--rule:light-dark(#e3e6eb,#272c35);--soft:light-dark(#f3f5f8,#161a21);--q1:#e6261f;--q2:#ffb400;--q3:light-dark(#0a5cff,#4f8dff);--q4:var(--ink);--q5:#00a05a;--pale:light-dark(#9aa3b2,#5c6573)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.mute{color:var(--mute)}.small{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--rule)}
+header h1{font-size:clamp(32px,4.6vw,52px);max-width:30ch}
+header .lede{max-width:62ch;margin:14px 0 0;font-size:17px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:26px;border-top:3px solid var(--ink)}
+.figs div{padding:12px 14px 4px 0}
+.figs b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.1}
+.figs span{font-size:14px;color:var(--mute)}
+.mapbox{max-width:1000px;margin:26px auto 0}
+svg.map{width:100%;height:auto;display:block}
+.map path{fill:none;stroke-width:14;stroke-linecap:round;stroke-linejoin:round}
+.map path.q1{stroke:var(--q1)}.map path.q2{stroke:var(--q2)}.map path.q3{stroke:var(--q3)}.map path.q4{stroke:var(--q4)}.map path.q5{stroke:var(--q5)}
+.map text{font-family:Figtree,system-ui,sans-serif;fill:var(--ink);font-size:20px;stroke:none}
+.map .tt{font-weight:800;font-size:21px}
+.map .st{cursor:pointer}
+.map .st circle{stroke:var(--bg);stroke-width:5}
+.map .st text.n{fill:#fff;font-weight:800;font-size:19px}
+.map .st.k2 text.n{fill:#121417}
+.map .st.k4 text.n{fill:var(--bg)}
+.map .st:hover circle,.map .st:focus-visible circle,.map .st.on circle{stroke:var(--ink)}
+.map .st:focus{outline:none}
+.map .hub{fill:var(--ink)}.map .hubt{fill:var(--bg);font-weight:800;font-size:23px}
+.list{display:none;gap:10px;margin-top:22px}
+.list button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink);font:600 16px Figtree,system-ui,sans-serif;text-align:left;cursor:pointer}
+.list i{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff}
+@media(max-width:620px){.mapbox{display:none}.list{display:grid}}
+</style>
+<header class="band">
+<div class="wrap">
+<h1>Four shocks in seven years, and the world held up. The cushions are now almost used up.</h1>
+<p class="lede">A study map built around five questions for my Advanced Macroeconomics course, using the IMF World Economic Outlook, October 2026.</p>
+<div class="figs">
+<div><b>3.1%</b><span>projected world growth 2026 (3.4% in 2027)</span></div>
+<div><b>4.7%</b><span>projected global headline inflation 2026</span></div>
+<div><b>−0.3 pp</b><span>estimated growth hit from the Hormuz closure</span></div>
+<div><b>≈95%</b><span>global public debt, % of GDP</span></div>
+</div>
+<div class="mapbox">
+<svg class="map" viewBox="0 0 1000 500" role="img" aria-label="Metro-style map: five lines from the report hub to the five study questions">
+<path class="q1" d="M400,230 H380 L300,150 H60"/>
+<path class="q5" d="M400,270 H380 L300,350 H60"/>
+<path class="q2" d="M600,230 H620 L700,150 H940"/>
+<path class="q3" d="M600,250 H940"/>
+<path class="q4" d="M600,270 H620 L700,350 H940"/>
+<rect class="hub" x="400" y="205" width="200" height="90" rx="45"/>
+<text class="hubt" x="500" y="245" text-anchor="middle">IMF WEO</text>
+<text class="hubt" x="500" y="273" text-anchor="middle" style="font-weight:600;font-size:18px">Oct 2026</text>
+<text x="60" y="256" style="fill:var(--mute);font-size:16px">Pick a station to open a question</text>
+<g class="st" data-q="q1" tabindex="0" role="button" aria-label="Question 1"><circle cx="60" cy="150" r="28" fill="var(--q1)"/><text class="n" x="60" y="157" text-anchor="middle">Q1</text><text class="tt" x="34" y="84">Why the world held up,</text><text class="tt" x="34" y="110">and how to stay resilient</text></g>
+<g class="st" data-q="q5" tabindex="0" role="button" aria-label="Question 5"><circle cx="60" cy="350" r="28" fill="var(--q5)"/><text class="n" x="60" y="357" text-anchor="middle">Q5</text><text class="tt" x="34" y="410">US–China tariffs</text><text class="tt" x="34" y="436">and redirected trade</text></g>
+<g class="st k2" data-q="q2" tabindex="0" role="button" aria-label="Question 2"><circle cx="940" cy="150" r="28" fill="var(--q2)"/><text class="n" x="940" y="157" text-anchor="middle">Q2</text><text class="tt" x="966" y="84" text-anchor="end">Strait of Hormuz closed:</text><text class="tt" x="966" y="110" text-anchor="end">why growth held up</text></g>
+<g class="st" data-q="q3" tabindex="0" role="button" aria-label="Question 3"><circle cx="940" cy="250" r="28" fill="var(--q3)"/><text class="n" x="940" y="257" text-anchor="middle">Q3</text><text class="tt" x="966" y="200" text-anchor="end">Inflation in the US,</text><text class="tt" x="966" y="224" text-anchor="end">euro area and UK</text></g>
+<g class="st k4" data-q="q4" tabindex="0" role="button" aria-label="Question 4"><circle cx="940" cy="350" r="28" fill="var(--q4)"/><text class="n" x="940" y="357" text-anchor="middle">Q4</text><text class="tt" x="966" y="410" text-anchor="end">Government debt</text><text class="tt" x="966" y="436" text-anchor="end">and real interest rates</text></g>
+</svg>
+</div>
+<div class="list">
+<button data-q="q1"><i style="background:var(--q1)">Q1</i>Why the world held up, and how to stay resilient</button>
+<button data-q="q2"><i style="background:var(--q2);color:#121417">Q2</i>Strait of Hormuz closed: why growth held up</button>
+<button data-q="q3"><i style="background:var(--q3)">Q3</i>Inflation in the US, euro area and UK</button>
+<button data-q="q4"><i style="background:var(--q4);color:var(--bg)">Q4</i>Government debt and real interest rates</button>
+<button data-q="q5"><i style="background:var(--q5)">Q5</i>US–China tariffs and redirected trade</button>
+</div>
+</div>
+</header>
+
+<style>
+#qs{background:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{min-height:44px;min-width:64px;padding:8px 18px;border-radius:22px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);font:800 16px Figtree,system-ui,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.tabs button:focus-visible,.list button:focus-visible{outline:3px solid var(--q3);outline-offset:2px}
+.panel{display:none;background:var(--bg);border-radius:14px;padding:clamp(18px,3vw,34px);border-top:10px solid var(--c)}
+.panel.on{display:block}
+.panel .q{font-size:clamp(24px,3vw,34px)}
+.iss{margin:18px 0 0;padding:16px 20px;background:#1c2028;color:#f2f4f7;border-radius:12px;border-left:8px solid var(--c);font-size:17px}
+.panel h3{font-size:19px;margin:0 0 8px}
+.lead{margin:22px 0 0;max-width:78ch}
+.steps4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:20px}
+.steps4 div{padding:14px 16px;border-radius:12px;background:var(--soft)}
+.steps4 h4{margin:0 0 6px;font-size:17px;display:flex;gap:8px;align-items:center}
+.steps4 h4 i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--c);color:#fff;font-style:normal;font-size:14px;display:grid;place-items:center}
+.steps4 p,.steps4 ul{margin:0;font-size:15.5px}
+.steps4 ul{padding-left:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px;margin-top:22px}
+.fig{border:1px solid var(--rule);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.fig h3{font-size:18px;margin:0}
+.fig .sub{font-size:14px;color:var(--mute);margin:-4px 0 0}
+.fig p{margin:0;font-size:15.5px}
+.fig ul{margin:0;padding-left:18px;font-size:15.5px}
+.fig.wide{grid-column:1/-1}
+svg.ch{width:100%;display:block;overflow:visible}
+svg.ch text{font:13px Figtree,system-ui,sans-serif;fill:var(--mute)}
+svg.ch text.k{fill:var(--ink);font-weight:600}
+.cap{font-size:13px;color:var(--mute);margin:0}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:24px;padding-top:18px;border-top:1px solid var(--rule)}
+.terms h3{grid-column:1/-1;margin:0}
+.terms p{margin:0;font-size:15px;padding:10px 12px;border:1px solid var(--rule);border-radius:10px}
+.terms p b{display:block}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:15px}
+.row .v{font-weight:800;text-align:right;white-space:nowrap}
+.trk{position:relative;height:24px;background:var(--soft);border-radius:4px}
+.trk .b{position:absolute;top:0;bottom:0;border-radius:4px}
+.trk .z{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border-radius:2px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+@media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow div{padding:12px;border-radius:10px;background:var(--soft);font-size:15px}
+.flow div b{display:block;margin-bottom:4px}
+.flow div.last{background:var(--c);color:#fff}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px 18px}
+.kf b{display:block;font-size:26px;font-weight:800;line-height:1.1}
+.kf span{font-size:14px;color:var(--mute)}
+.formula{font-size:20px;font-weight:800;margin:6px 0}
+</style>
+<section id="qs" class="band">
+<div class="wrap">
+<div class="tabs" role="tablist" aria-label="Questions">
+<button role="tab" data-q="q1" aria-selected="true">Q1</button>
+<button role="tab" data-q="q2" aria-selected="false">Q2</button>
+<button role="tab" data-q="q3" aria-selected="false">Q3</button>
+<button role="tab" data-q="q4" aria-selected="false">Q4</button>
+<button role="tab" data-q="q5" aria-selected="false">Q5</button>
+</div>
+
+<article class="panel on" id="q1" style="--c:var(--q1)">
+<h3 class="q">Q1 · 2020s shocks → why resilient → why strained → three pillars?</h3>
+<p class="iss">Many unlikely shocks in a row (pandemic, wars, tariffs), yet the economy held up thanks to its cushions: energy-market adjustment and the AI boom most recently. Now buffers are thin, risks are concentrated and debt is expensive. The fix: diversify technology, diversify trade, and build buffers.</p>
+<div class="steps4" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+<div><h4><i>1</i>The shocks</h4><p>In less than seven years: the pandemic and the supply bottlenecks after it, the war in Ukraine (2022), US tariffs (2025), and the war in the Middle East with the Strait of Hormuz closed (2026). Each one alone would be rare. Having them back to back is what makes the 2020s unprecedented.</p></div>
+<div><h4><i>2</i>Why the economy held up</h4><p>Think of it as cushions that absorbed each hit:</p><ul><li>Households and firms had cash from the pandemic support, and had locked in long, fixed-rate loans while rates were low.</li><li>Labour markets stayed strong and banks survived the sharpest tightening in half a century.</li><li>Central banks were credible, so expectations stayed anchored and inflation came down.</li><li>In 2025–26: firms adapted to tariffs, the energy market adjusted, and the AI investment boom pushed demand up while the war pushed it down.</li></ul></div>
+<div><h4><i>3</i>Why resilience is under strain</h4><p>Each cushion has been used:</p><ul><li><b>Energy:</b> inventories that softened the oil shock are run down.</li><li><b>Monetary room:</b> inflation is back up, so central banks can't cut.</li><li><b>Fiscal room:</b> debt is high and real rates are positive, so debt is no longer cheap.</li><li><b>Growth:</b> it leans on an AI boom concentrated in a few firms and countries.</li></ul><p style="margin-top:6px">So the next shock would hit an economy with less room to absorb it.</p></div>
+<div><h4><i>4</i>What to do</h4><p><b>Now:</b> restrained fiscal policy to rebuild buffers, and monetary policy tight enough to bring inflation back to target, with central bank independence.</p><p style="margin-top:6px"><b>Medium term, three pillars:</b> diversify technology (above all energy sources), diversify trade, and build supply buffers in energy, water, food and other critical inputs. They reinforce each other: diversification means a shock hits a smaller part of the economy, and buffers absorb whatever still hits. Reshoring is rejected because it just moves the concentration risk home. Plus international cooperation: from coping to rebuilding.</p></div>
+</div>
+<div class="grid">
+<div class="fig wide">
+<h3>From coping to rebuilding</h3>
+<div class="flow">
+<div><b>Shocks</b>Pandemic, wars in Ukraine and the Middle East, tariffs</div>
+<div><b>Held up</b>Cash cushions, anchored expectations, energy adjustment, AI boom</div>
+<div><b>Strain</b>Inventories run down, AI concentration, debt × high real rates</div>
+<div class="last"><b>Three pillars</b>Diversify technology · Diversify trade · Supply buffers</div>
+</div>
+<div class="kf" style="margin-top:6px">
+<div><b>3.1% / 3.4%</b><span>projected world growth 2026 / 2027</span></div>
+<div><b>4.7% / 4.1%</b><span>projected headline inflation 2026 / 2027</span></div>
+</div>
+</div>
+</div>
+<div class="terms">
+<h3>Terms</h3>
+<p><b>Policy buffers</b>Room to respond to the next shock: low debt (fiscal space), credible central banks with room to cut, and physical stocks like energy inventories.</p>
+<p><b>Monetary tightening</b>Raising policy rates to make credit expensive and cool demand.</p>
+<p><b>Concentration risk</b>When much of something (chips, oil routes, growth) depends on a few places, one disruption spreads everywhere.</p>
+<p><b>Reshoring</b>Moving production back home. Rejected here: it doesn't diversify, it just concentrates risk domestically.</p>
+</div>
+</article>
+
+<article class="panel" id="q2" style="--c:var(--q2)">
+<h3 class="q">Q2 · Why did the Hormuz closure hurt growth less than expected?</h3>
+<p class="iss">Hormuz closure = a big oil supply shock, about −0.9 pp of world growth on its own. Rerouting, other producers and inventories held oil at about $85 instead of $110, and a less oil-intensive economy did the rest. Net loss only about −0.3 pp.</p>
+<p class="lead">Before the war, about 20 million barrels of oil a day (mb/d) went through the Strait of Hormuz, roughly a quarter of the world's seaborne oil trade. Oil prices almost doubled at first, then settled 20–40% above pre-war levels. Figure 1.3 shows why the damage stayed small.</p>
+<div class="grid">
+<div class="fig">
+<h3>The world needs less oil per unit of GDP</h3>
+<p class="sub">Oil used per dollar of world GDP (PPP), index 2024 = 100</p>
+<svg class="ch" id="c-oil" data-h="190"></svg>
+<p>Oil intensity has fallen steadily since 1980, by about 20% since the mid-2010s alone, and energy use per dollar of GDP fell 32% over two decades. When oil is a smaller input into production, the same price spike costs less output.</p>
+</div>
+<div class="fig">
+<h3>Electricity is getting greener</h3>
+<p class="sub">World electricity generation by source, index 2010 = 100</p>
+<svg class="ch" id="c-elec" data-h="190"></svg>
+<p>Since 2010 renewables have more than doubled while fossil-fuel power has grown much more slowly. Renewables account for 60% of the increase in electricity. Caveat: AI data centres need a lot of power, so it's unclear whether this continues.</p>
+</div>
+<div class="fig wide">
+<h3>Effect of the oil shock on 2026 world growth, pp</h3>
+<div class="chart" id="wf" style="display:grid;gap:8px"></div>
+<ul>
+<li><b>Closure, no adjustment:</b> oil would average about $110 a barrel, cutting world growth by 0.9 pp.</li>
+<li><b>Flexible supply (+0.5):</b> Gulf producers rerouted oil to other ports, producers outside the Gulf added 2 mb/d, and inventories released 4 mb/d. Oil averages about $85 instead. Demand still had to fall by about 5 mb/d, and China cut its crude imports by 23%.</li>
+<li><b>Less oil-intensive economy (+0.1):</b> the 20% lower oil intensity since the mid-2010s softened the hit further. Net: −0.3 pp.</li>
+</ul>
+</div>
+<div class="fig wide" style="background:var(--soft);border:0">
+<h3>The picture</h3>
+<p>The economy had room to bend: spare supply elsewhere, oil in storage, and less dependence on oil than in past shocks. That room absorbed about two thirds of the hit. But the inventories have now been used, so the same disruption next time would meet a thinner cushion.</p>
+</div>
+</div>
+<div class="terms">
+<h3>Terms</h3>
+<p><b>PPP (purchasing power parity)</b>Compares countries by how much they produce, not by market exchange rates, so cheap countries don't look artificially small. Oil intensity is measured per dollar of PPP GDP.</p>
+<p><b>Supply shock</b>A cut in what can be produced or delivered. It pushes prices up and output down at the same time.</p>
+<p><b>Oil (energy) intensity</b>Oil or energy used per unit of GDP. The lower it is, the less an oil shock hurts growth.</p>
+</div>
+</article>
+
+<article class="panel" id="q3" style="--c:var(--q3)">
+<h3 class="q">Q3 · Inflation in the 2020s: US vs euro area vs UK, and what drives it?</h3>
+<p class="iss">The pandemic first pushed inflation down (2020). Reopening, stimulus and supply bottlenecks pushed it up in 2021, and the Ukraine energy shock took it to its 2022 peak. Expectations stayed anchored. US: smaller peak, but core kept up by a hot labour market. Euro area: big energy peak that passed through to other prices, then fell fast. UK: highest peak and still sticky. In 2026, Hormuz brings a new energy spike.</p>
+<div class="steps4">
+<div><h4><i>1</i>Shocks to specific prices</h4><p>Big jumps in a few prices (energy, food, shipping, chips) lift headline inflation at once. This is the red part of the charts.</p></div>
+<div><h4><i>2</i>Pass-through</h4><p>Firms pass higher energy and input costs on to other prices and wages. That turns a one-off shock into higher core inflation. Strongest in Europe.</p></div>
+<div><h4><i>3</i>Labour market tightness</h4><p>Many vacancies per unemployed worker push wages, and then service prices, up. This mattered most in the US.</p></div>
+<div><h4><i>4</i>Expectations</h4><p>If people expect high inflation, they set prices and wages to match. They stayed anchored, which is why inflation could come down.</p></div>
+</div>
+<div class="grid">
+<div class="fig wide">
+<h3>Headline inflation split into core and price shocks</h3>
+<p class="sub">Percentage points above December 2019 · same scale for all three</p>
+<div class="legend"><span><i style="background:var(--q3)"></i>Core (underlying) inflation</span><span><i style="background:var(--q1)"></i>Headline shocks (energy, food, etc.)</span><span><i style="background:var(--ink);height:3px;vertical-align:3px"></i>Headline inflation</span></div>
+<div class="tri" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px">
+<div><p style="font-weight:800;margin:0">United States</p><svg class="ch" id="c-us" data-h="170"></svg></div>
+<div><p style="font-weight:800;margin:0">Euro area</p><svg class="ch" id="c-ea" data-h="170"></svg></div>
+<div><p style="font-weight:800;margin:0">United Kingdom</p><svg class="ch" id="c-uk" data-h="170"></svg></div>
+</div>
+<p class="cap">Simplified redraw of Fig 1.7; values ≈ read off the figure.</p>
+<ul>
+<li><b>2020:</b> the pandemic dip. The US drop is deepest, as energy and travel prices collapsed.</li>
+<li><b>2021–22:</b> the surge is mostly red everywhere: reopening, bottlenecks, then the energy shock. Peaks: US ≈ +7, euro area ≈ +11, UK ≈ +14 pp.</li>
+<li><b>2023–24:</b> red turns negative as energy prices fall. In the US, blue core stays high longer. In the euro area, both fall fast.</li>
+<li><b>2024–26:</b> US and euro area back near zero, then a new red spike in 2026 (Hormuz). The UK never fully comes back, with inflation staying ≈ 2–4 pp above pre-pandemic.</li>
+</ul>
+</div>
+<div class="fig wide">
+<h3>What kept core inflation high in 2022–23</h3>
+<p class="sub">Largest contributions to core, pp (≈ read off Fig 1.7)</p>
+<div class="legend"><span><i style="background:var(--q2)"></i>Pass-through of price shocks</span><span><i style="background:var(--q5)"></i>Labour market tightness</span><span><i style="background:var(--pale)"></i>Longer-term expectations</span></div>
+<div id="drv" style="display:grid;gap:8px"></div>
+<p>Same shock, different transmission. In the US, a hot labour market (wages) kept core up after the energy shock faded. In Europe, the energy shock itself spread through prices. Expectations hardly contribute anywhere: anchored.</p>
+</div>
+</div>
+<div class="terms">
+<h3>Terms</h3>
+<p><b>Headline vs core</b>Headline covers the whole basket; core strips out the volatile parts (food, energy; here the weighted median). Energy shocks hit headline first.</p>
+<p><b>Pass-through</b>An energy shock spreading into other prices and wages (second-round effects).</p>
+<p><b>Labour market tightness</b>Many vacancies per unemployed worker, so wages rise. Measured by the vacancy-to-unemployment ratio.</p>
+<p><b>Anchored expectations</b>People still believe in the 2% target, so shocks cause temporary inflation instead of a wage-price spiral.</p>
+<p><b>Supply bottlenecks</b>2021: demand came back faster than ships, chips and workers could, so shortages pushed prices up.</p>
+</div>
+</article>
+
+<article class="panel" id="q4" style="--c:var(--q4)">
+<h3 class="q">Q4 · Debt: long-run trend, big countries, and the role of real rates and maturities?</h3>
+<p class="iss">Debt jumps with every crisis and now sits near its WWII peak (about 95% of GDP). Most big countries run deficits too large to stabilize it. Real rates went from negative to about +2%, so cheap debt became expensive. Short maturities, especially in the US, mean higher rates hit budgets quickly. Consolidation is needed.</p>
+<div class="lead">
+<p class="formula">Δb ≈ (r − g) · b − pb</p>
+<p style="margin:0">How the debt ratio <b>b</b> (debt/GDP) changes each year: <b>r</b> = real interest rate on the debt, <b>g</b> = real GDP growth, <b>pb</b> = primary balance. If r &gt; g, debt grows by itself unless the government runs a primary surplus. Each chart below shows one piece of this formula.</p>
+</div>
+<div class="grid">
+<div class="fig">
+<h3>Global public debt since 1886</h3>
+<p class="sub">% of GDP · grey bands = crises</p>
+<svg class="ch" id="c-debt" data-h="200"></svg>
+<p>Debt rises in steps with each crisis. After WWII (≈130%) it fell to ≈35% by the 1970s, because fast growth and inflation made g bigger than r. Since the 1980s it has climbed without coming back down between crises. COVID pushed it to ≈100%, and it's ≈95% now: near the WWII peak, but without a post-war growth boom to shrink it.</p>
+</div>
+<div class="fig">
+<h3>Real long-term interest rates</h3>
+<p class="sub">10-year bond yield minus expected inflation, %</p>
+<svg class="ch" id="c-rr" data-h="200"></svg>
+<p>This is <b>r</b>. From 2015 to 2021 it was mostly negative: inflation eroded the debt faster than interest grew it, so borrowing was nearly free. With the 2022–23 tightening it jumped about 4 pp. Now it's UK ≈ 2.7%, US ≈ 2.1%, euro area ≈ 1.5%, and Japan has turned positive (≈ 0.8%). Debt that was cheap is now expensive.</p>
+</div>
+<div class="fig wide">
+<h3>Primary balance vs the balance that stabilizes debt</h3>
+<p class="sub">% of GDP · bars = primary balance in each period · square = debt-stabilizing primary balance (DSPB) for 2026</p>
+<div class="legend"><span><i style="background:#2f5d9e"></i>2015–19</span><span><i style="background:var(--q1)"></i>2020–25</span><span><i style="background:var(--q2)"></i>2026 projected</span><span><i style="background:var(--ink)"></i>DSPB 2026</span></div>
+<svg class="ch" id="c-pb" data-h="250"></svg>
+<p class="cap">Values ≈ read off Fig 1.8, panel 2.</p>
+<p><b>Primary balance</b> = tax revenue minus government spending, <i>not counting interest payments</i>. Positive is a primary surplus, negative a primary deficit. It shows whether the government covers its running costs, before paying for old debt.</p>
+<p><b>DSPB</b> = the primary balance that keeps debt/GDP flat. Example: debt is 100% of GDP, r = 3%, g = 1%. Interest adds 3% of GDP to the debt each year and growth shrinks the ratio by 1%, so the net push is +2%. The government needs a primary surplus of 2% (DSPB = +2) just to stand still. If instead g &gt; r, the DSPB is negative: a small deficit is fine.</p>
+<p><b>How to read it:</b> compare the yellow bar with the square. Yellow below the square means debt keeps rising. That's almost everyone: China is ≈6 pp short, France ≈3, Brazil ≈3.7 (high rates make its DSPB a surplus), the US ≈2. Only India sits above its square. Deficits in 2020–25 (red) were much larger than before the pandemic (blue). As real rates rise, the squares move up and the gap gets harder to close.</p>
+</div>
+<div class="fig wide">
+<h3>How much debt must be refinanced each year</h3>
+<p class="sub">% of GDP, 2025 · ≈ average years to maturity in brackets</p>
+<div id="refi" style="display:grid;gap:8px"></div>
+<p>Higher rates only bite when old debt is rolled over. Short maturities and heavy use of T-bills mean a big share of debt is refinanced every year at today's higher rates. The US has the shortest maturity (≈6 years), about 58% of its borrowing in T-bills, and must roll over ≈31% of GDP a year. The UK borrows very long (≈13.5 years), so higher rates reach its budget slowly. Maturities are shortening, which raises refinancing risk.</p>
+</div>
+</div>
+<div class="terms">
+<h3>Terms</h3>
+<p><b>Primary balance</b>Taxes minus spending, excluding interest. Surplus (+) or deficit (−), in % of GDP.</p>
+<p><b>Real interest rate</b>Interest minus (expected) inflation. Negative means inflation erodes the debt; positive means the debt grows unless the government runs surpluses.</p>
+<p><b>r vs g</b>g = real GDP growth. Debt/GDP stays stable without surpluses only if g ≥ r. Only surprise inflation erodes debt, since lenders price in expected inflation.</p>
+<p><b>DSPB</b>The primary balance that keeps debt/GDP flat. Below it, debt rises. Higher rates raise it.</p>
+<p><b>Fiscal consolidation</b>Cutting the deficit by raising taxes and/or cutting spending.</p>
+<p><b>T-bills</b>Government debt maturing within a year. Heavy use means constant refinancing at current rates.</p>
+<p><b>Term premium</b>Extra yield for lending long instead of rolling short loans. Rises with debt and inflation worries.</p>
+</div>
+</article>
+
+<article class="panel" id="q5" style="--c:var(--q5)">
+<h3 class="q">Q5 · After the April 2025 tariffs, where did China–US trade go?</h3>
+<p class="iss">The tariffs cut China–US trade by about a quarter. But the US took only 15% of China's exports, so the loss was 3.3 pp of China's total exports, and extra sales to other countries (4.7 pp above trend) covered it. Total exports stayed within about 1 pp of trend. China rerouted far more than the US (39% vs 7% of trade at risk). Trade bends rather than breaks, but duplicated supply chains cost more over time.</p>
+<div class="grid">
+<div class="fig">
+<h3>A big bilateral fall, a small dent in total exports</h3>
+<p class="sub">Effect on total export growth vs pre-tariff trend, pp (Feb 2025–Jan 2026)</p>
+<div id="acct" style="display:grid;gap:8px"></div>
+<p><b>Why a 22% fall is only 3.3 pp:</b> the US took about 15% of China's exports. Losing 22% of that 15% is 0.22 × 15 ≈ 3.3% of China's total exports. Meanwhile, exports to the rest of the world (the other 85%) ran 4.7 pp above trend, so the two roughly cancel out. Same for the US: 25% of a 7% share ≈ 1.7 pp lost, +2.6 pp gained elsewhere.</p>
+</div>
+<div class="fig">
+<h3>How much of the trade at risk found new buyers</h3>
+<p class="sub">% of trade at risk, within a year</p>
+<div class="legend"><span><i style="background:color-mix(in srgb,var(--q5) 35%,transparent)"></i>Above pre-shock level</span><span><i style="background:var(--q5)"></i>Caused by the tariffs</span></div>
+<div id="redir" style="display:grid;gap:10px"></div>
+<p><b>Trade at risk</b> = what China sold of the affected products to the US <i>before</i> the tariffs. Call it 100. A year later, China sold 52 more of those same products to other countries: the tall bar. But those sales were already growing before the tariffs, so part of that would have happened anyway. Removing the old trend leaves <b>39</b> caused by the tariffs: the short bar.</p>
+<p>Note this is a share of <i>all</i> pre-tariff sales of those products to the US, not a share of the lost trade. The US redirected far less (7), because China was more exposed: 15% of its exports went to the US, against 7% the other way.</p>
+</div>
+<div class="fig wide" style="background:var(--soft);border:0">
+<h3>The picture</h3>
+<p>Trade bends rather than breaks. About half of the redirected trade went to emerging and advanced Asia and about a fifth to the EU. Firms found new buyers fast, which is the trade diversification Tenreyro asks for. The warning: keeping separate supply chains means duplication and higher operating costs, and those efficiency losses build up over time.</p>
+</div>
+</div>
+<div class="terms">
+<h3>Terms</h3>
+<p><b>Trade deflection</b>Redirecting the same products from a tariff-imposing market to third countries.</p>
+<p><b>Trade at risk</b>What each country exported of the affected products to the other before the tariffs.</p>
+<p><b>Total exports vs trade balance</b>What held up was total exports. The trade balance (exports − imports) is a different measure, closer to the current account.</p>
+<p><b>Current account</b>Exports − imports, or equivalently saving − investment. China's surplus drove the recent widening of imbalances; the US is the world's largest deficit economy.</p>
+</div>
+</article>
+</div>
+</section>
+
+<style>
+.themes{margin-top:22px;border-top:3px solid var(--ink)}
+.th{display:grid;grid-template-columns:12em minmax(0,1fr);gap:8px 28px;padding:18px 0;border-bottom:1px solid var(--rule)}
+@media(max-width:640px){.th{grid-template-columns:minmax(0,1fr)}}
+.th h3{font-size:22px;display:flex;align-items:center;gap:10px}
+.th h3 i{flex:none;width:18px;height:18px;border-radius:50%;border:4px solid var(--ink)}
+.th p{margin:0}
+.th ul{margin:0;padding-left:20px}
+</style>
+<section class="band" id="themes">
+<div class="wrap">
+<h2>The report in five lines</h2>
+<div class="themes">
+<div class="th"><h3><i></i>Shocks</h3><ul>
+<li>Pandemic and supply bottlenecks (2020–22)</li>
+<li>War in Ukraine and the energy shock (2022)</li>
+<li>US tariffs and retaliation (2025)</li>
+<li>War in the Middle East, Strait of Hormuz closed (2026)</li>
+<li>AI investment boom, a positive demand shock</li></ul></div>
+<div class="th"><h3><i></i>Why it held up</h3><p>Energy supply adjusted and the world uses less oil per unit of GDP. AI investment propped up demand and trade. Trade was redirected rather than lost. Expectations stayed anchored, and households and firms had cash cushions and long fixed-rate loans.</p></div>
+<div class="th"><h3><i></i>Strains</h3><p>Energy inventories run down. AI gains concentrated in a few firms and economies. Headline inflation back up to 4.7%. Debt near 95% of GDP while real rates turned positive and maturities got shorter.</p></div>
+<div class="th"><h3><i></i>Outlook</h3><p>Projected growth 3.1% in 2026 and 3.4% in 2027, but only 3.2% a year in 2028–31 against 3.7% before the pandemic. Assumes Hormuz reopens from March 2027. Risks tilted to the downside.</p></div>
+<div class="th"><h3><i></i>Urgent choices</h3><p>Fiscal consolidation to rebuild buffers. Monetary policy tight enough to reach target, with central bank independence. Three pillars for supply-side resilience: diversify technology, diversify trade, build buffers. Cooperation, with no export bans and open trade routes.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#picks{background:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px;margin-top:22px}
+.card{background:var(--bg);border-radius:14px;padding:clamp(18px,2.6vw,28px);display:flex;flex-direction:column;gap:12px}
+.card h3{font-size:22px}
+.card p{margin:0}
+.card .meta{font-size:14px;color:var(--mute);margin:0}
+.split{display:flex;height:44px;border-radius:8px;overflow:hidden;font-weight:800;color:#fff}
+.split div{display:flex;align-items:center;padding-inline:12px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:14px;padding:4px 10px;border-radius:14px;background:var(--soft)}
+.sc{border-left:6px solid var(--s);padding:4px 0 4px 14px}
+.sc b{display:block;font-size:17px}
+.sc p{font-size:15.5px}
+.evts{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mute);margin:0;padding:0;list-style:none}
+.evts b{font-weight:800}
+</style>
+<section class="band" id="picks">
+<div class="wrap">
+<h2>Interesting takeaways beyond the preparatory questions</h2>
+<div class="cards">
+
+<div class="card">
+<p class="meta">Figure 1.2</p>
+<h3>The IMF keeps being surprised, recently on the upside</h3>
+<p>Each bar is actual world growth minus what the IMF forecast a year earlier. Red means worse than expected, blue better. After the GFC the IMF kept overestimating growth. COVID and the invasion of Ukraine were big negative surprises. Since 2023 it has underestimated growth three years in a row: either momentum was stronger than thought, or repeated shocks have made economies structurally better at adapting.</p>
+<svg class="ch" id="c-fe" data-h="220"></svg>
+<ul class="evts" id="evts"></ul>
+<p class="cap">Bars beyond the axis are cut, with their value shown. Values ≈ read off Fig 1.2.</p>
+</div>
+
+<div class="card">
+<p class="meta">Figures 1.5–1.6</p>
+<h3>AI hardware runs through two economies, and its gains spread along the supply chain</h3>
+<div class="split"><div style="flex:62;background:var(--q3)">Taiwan + Korea 62%</div><div style="flex:38;background:var(--pale)">Rest 38%</div></div>
+<p class="cap">Share of net trade in AI-related computing hardware, 2025.</p>
+<p>Only a few economies make advanced chips at scale. Demand is just as concentrated: China and the US account for more than 75% of net imports of AI hardware and 57% of new data centres since 2024.</p>
+<p><b>Value-added spillovers (Fig 1.6):</b> when Korea and Taiwan export more chips and electronics, they buy inputs from others along the chain. The IMF simulates a 40% rise in these exports and finds the gains reach two groups:</p>
+<p style="font-weight:800;font-size:15px">Commodity exporters (energy, metals)</p>
+<div class="chips"><span>Peru</span><span>Lao P.D.R.</span><span>Chile</span><span>DR Congo</span><span>Kazakhstan</span><span>Indonesia</span><span>Brunei</span><span>Australia</span><span>Saudi Arabia</span><span>UAE</span></div>
+<p style="font-weight:800;font-size:15px">Manufacturing and services hubs</p>
+<div class="chips"><span>Vietnam</span><span>Singapore</span><span>Malaysia</span><span>Japan</span><span>Philippines</span><span>Thailand</span><span>Switzerland</span><span>ASEAN</span><span>Europe</span><span>Central and South America</span></div>
+<p>For Gulf oil exporters, these gains depend on maritime trade getting back to normal after Hormuz.</p>
+</div>
+
+<div class="card">
+<p class="meta">Box 1.2</p>
+<h3>Three AI futures: in the near term, the downside outweighs the upside</h3>
+<div class="sc" style="--s:var(--q3)"><b>A · Strong payoffs</b><p>AI investment is bigger than expected, mostly in the US (US investment +4% by 2029, China +1%), and much of the equipment is bought from Asia. Productivity gains come early: +0.8% over ten years, two thirds of it within five. World GDP is 0.6% higher by 2029, the US 1.3% higher by 2031.</p></div>
+<div class="sc" style="--s:var(--q2)"><b>B · Capacity constraints</b><p>The same spending, but Asian chip makers can't keep up, so prices of high-end tech jump (export prices of Asian tech exporters up 40%). Productivity gains arrive later. US inflation rises 0.4 pp and US rates about 0.7 pp, which hurts emerging markets outside Asia. World GDP only 0.2% higher by 2029, but the same long-run gain as A.</p></div>
+<div class="sc" style="--s:var(--q1)"><b>C · Market correction</b><p>The productivity gains fail to show, so AI investment unwinds (US investment −5%). US equities fall 20% (15% elsewhere), risk and term premiums rise, and the dollar weakens about 6%. World GDP 1.1% lower by 2028, the US 1.8% and Asia 1.7% lower.</p></div>
+<div id="scen" style="display:grid;gap:8px"></div>
+<p class="cap">World GDP, % deviation from baseline (A and B by 2029, C by 2028, long run for A and B).</p>
+</div>
+
+<div class="card">
+<p class="meta">Figure 1.13</p>
+<h3>When banks lend to the state, firms get less</h3>
+<p>Banks in emerging and low-income economies hold far more government bonds than in the early 2000s. Bank-level data show that more bond holdings go with less lending to the private sector, especially in high-debt economies. So high public debt can crowd out private investment and tie bank health to government health. The debt story from Q4, seen from the banks' side.</p>
+<div id="sbn" style="display:grid;gap:8px"></div>
+<p class="cap">Increase in the average bank's government bond holdings relative to total assets since the early 2000s.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer class="band small mute">
+<div class="wrap">Source: IMF, <i>World Economic Outlook, October 2026: Resilience Under Strain, Urgent Choices</i>, pp. xi–30. Charts are simplified redraws; values marked ≈ are read off the report's figures. Study notes for Advanced Macroeconomics, University of Gothenburg.</div>
+</footer>
+
+<style>
+@media print{
+@page{size:A4;margin:11mm}
+:root{color-scheme:light}
+body{font-size:11.5px;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact;display:flex;flex-direction:column}
+header{order:1;border:0}#themes{order:2}footer{order:3}#qs{order:4}#picks{order:5}
+.band{padding:0 0 10px}
+header h1{font-size:24px;max-width:none}header .lede{font-size:13px;margin-top:6px}
+.figs{margin-top:10px}.figs div{padding:5px 10px 2px 0}.figs b{font-size:22px}
+.mapbox{display:block!important;max-width:560px;margin:6px auto 0}.list,.tabs{display:none!important}
+#qs,#picks{background:none}
+#qs{break-before:page}
+.panel{display:block!important;break-before:auto;margin-top:12px;border:1px solid var(--rule);border-top:8px solid var(--c);padding:12px 14px}
+#q1{margin-top:0}
+.panel .q,.iss{break-after:avoid}
+.fig.wide{break-inside:auto}svg.ch,.tri,.legend,.fig h3,.fig .sub,.terms h3{break-inside:avoid;break-after:avoid}
+.fig.wide{break-inside:avoid}#q4 .fig.wide:has(#c-pb){break-inside:auto}
+.panel .q{font-size:18px}
+.iss{font-size:12.5px;margin-top:8px;padding:9px 12px}
+.lead{margin-top:10px}.formula{font-size:16px}
+.steps4{gap:8px;margin-top:10px}.steps4 div{padding:9px 11px}.steps4 h4{font-size:14px}.steps4 p,.steps4 ul{font-size:11.5px}
+.grid{gap:9px;margin-top:10px;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.steps4{grid-template-columns:repeat(2,minmax(0,1fr))!important}#q3 .steps4{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.tri{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+.row{grid-template-columns:7em minmax(0,1fr) 3.4em}#refi .row{grid-template-columns:9.5em minmax(0,1fr) 3em}
+.fig{padding:9px 11px;gap:5px;break-inside:avoid}.fig h3{font-size:14px}.fig p,.fig ul{font-size:11.5px}.fig .sub{font-size:11px}
+.row{font-size:11.5px}.trk{height:15px}
+.terms{display:flex;flex-wrap:wrap;margin-top:10px;padding-top:8px;gap:6px}.terms h3{flex-basis:100%;font-size:14px}
+.terms p{font-size:10.5px;padding:6px 8px;flex:1 1 23%;break-inside:avoid}
+.th{padding:8px 0;grid-template-columns:10em minmax(0,1fr)}.th h3{font-size:16px}
+#picks{break-before:page}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.card{border:1px solid var(--rule);break-inside:avoid;padding:10px;gap:6px;font-size:11px}
+.card h3{font-size:14px}.sc p{font-size:11px}.sc b{font-size:12.5px}.chips span{font-size:10.5px;padding:2px 7px}
+.flow div{font-size:11.5px;padding:8px}.kf b{font-size:18px}
+footer{padding-top:4px;font-size:10.5px}
+}
+</style>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+const pct=(v,lo,hi)=>(v-lo)/(hi-lo)*100;
+const el=(tag,at,txt)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;return e};
+const charts=[];
+const reg=(id,fn)=>{const s=document.getElementById(id);if(!s)return;const run=()=>{const w=s.clientWidth;if(!w)return;const h=+s.dataset.h;s.setAttribute('viewBox',`0 0 ${w} ${h}`);s.setAttribute('height',h);s.replaceChildren();fn(s,w,h)};charts.push(run);const ro=new ResizeObserver(run);ro.observe(s)};
+
+/* line chart */
+const lines=(s,w,h,o)=>{const m={l:34,r:o.r??92,t:12,b:24};const X=x=>m.l+(x-o.x0)/(o.x1-o.x0)*(w-m.l-m.r),Y=y=>m.t+(o.y1-y)/(o.y1-o.y0)*(h-m.t-m.b);
+(o.bands||[]).forEach(([a,b,l])=>{s.append(el('rect',{x:X(a),y:m.t,width:Math.max(3,X(b)-X(a)),height:h-m.t-m.b,fill:'var(--soft)'}));if(l)s.append(el('text',{x:(X(a)+X(b))/2,y:m.t+11,'text-anchor':'middle',style:'font-size:11px'},l))});
+o.yt.forEach(v=>{s.append(el('line',{x1:m.l,x2:w-m.r,y1:Y(v),y2:Y(v),stroke:v===0?'var(--mute)':'var(--rule)','stroke-width':v===0?1.2:1}));s.append(el('text',{x:m.l-6,y:Y(v)+4,'text-anchor':'end'},v))});
+o.xt.forEach(([v,l])=>s.append(el('text',{x:X(v),y:h-6,'text-anchor':'middle'},l)));
+const ends=[];o.series.forEach(se=>{s.append(el('polyline',{points:se.p.map(([x,y])=>X(x)+','+Y(y)).join(' '),fill:'none',stroke:se.c,'stroke-width':se.wd||2.6,'stroke-linejoin':'round'}));const [lx,ly]=se.p[se.p.length-1];ends.push({y:Y(ly),x:X(lx),t:se.n,c:se.c})});
+ends.sort((a,b)=>a.y-b.y);for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<14)ends[i].y=ends[i-1].y+14;
+ends.forEach(e=>{if(e.t)s.append(el('text',{x:e.x+6,y:e.y+4,class:'k',style:`fill:${e.c}`},e.t))});
+(o.notes||[]).forEach(([x,y,t,a])=>s.append(el('text',{x:X(x),y:Y(y),'text-anchor':a||'middle',class:'k',style:'font-size:12px'},t)));};
+
+reg('c-oil',(s,w,h)=>lines(s,w,h,{x0:1980,x1:2024,y0:50,y1:260,r:70,yt:[100,150,200,250],xt:[[1980,'1980'],[1990,'1990'],[2000,'2000'],[2010,'2010'],[2024,'2024']],series:[{n:'Oil per $',c:'var(--q2)',p:[[1980,250],[1982,235],[1985,212],[1988,205],[1990,192],[1995,182],[2000,168],[2003,160],[2005,150],[2008,138],[2010,134],[2012,125],[2015,120],[2018,113],[2020,103],[2022,102],[2024,100]]}],notes:[[1981,262,'≈250','start'],[2023,112,'100','end']]}));
+
+reg('c-elec',(s,w,h)=>lines(s,w,h,{x0:1980,x1:2024,y0:0,y1:250,r:84,yt:[0,50,100,150,200,250],xt:[[1980,'1980'],[1990,'1990'],[2000,'2000'],[2010,'2010'],[2024,'2024']],series:[
+{n:'Renewables',c:'var(--q5)',wd:3.2,p:[[1980,42],[1985,46],[1990,53],[1995,60],[2000,68],[2005,78],[2010,100],[2013,120],[2015,130],[2018,158],[2020,178],[2022,205],[2024,235]]},
+{n:'Total',c:'var(--ink)',p:[[1980,40],[1985,47],[1990,55],[1995,60],[2000,70],[2005,85],[2010,100],[2015,113],[2018,122],[2020,125],[2022,133],[2024,145]]},
+{n:'Fossil',c:'var(--q1)',p:[[1980,38],[1985,43],[1990,50],[1995,55],[2000,68],[2005,85],[2010,100],[2013,108],[2015,112],[2018,118],[2020,115],[2022,122],[2024,126]]},
+{n:'Nuclear',c:'var(--q2)',p:[[1980,25],[1983,38],[1985,55],[1988,68],[1990,72],[1995,85],[2000,95],[2005,100],[2010,100],[2012,88],[2015,92],[2018,97],[2020,100],[2022,98],[2024,103]]}]}));
+
+const wf=[['Hormuz closed',0,-0.9,'var(--q1)'],['Flexible supply',-0.9,-0.4,'var(--q3)'],['Less oil-intensive',-0.4,-0.3,'var(--q3)'],['Net effect',0,-0.3,'var(--ink)']];
+document.getElementById('wf').innerHTML=wf.map(([l,a,b,c],i)=>{const lo=-1,hi=0.1,x1=pct(Math.min(a,b),lo,hi),x2=pct(Math.max(a,b),lo,hi),d=i===3?b:b-a;
+return `<div class="row"><span>${l}</span><div class="trk"><span class="b" style="left:${x1}%;width:${x2-x1}%;background:${c}"></span><span class="z" style="left:${pct(0,lo,hi)}%"></span></div><span class="v">${d>0?'+':''}${d.toFixed(1)}</span></div>`}).join('');
+
+/* inflation decomposition */
+const infl={us:[[2020.0,0,0],[2020.25,-6.5,-0.5],[2020.5,1.5,-1],[2021.0,1,-0.5],[2021.5,5.5,1],[2021.75,3.5,1.8],[2022.0,6.5,3],[2022.5,6.8,4.5],[2022.8,1,4],[2023.0,1,3.5],[2023.5,0.5,2],[2024.0,1.5,2],[2024.5,-1,1.5],[2025.0,0,0.8],[2025.5,0.5,0.8],[2026.0,-0.5,0.5],[2026.35,4,0.2],[2026.55,1,0.5]],
+ea:[[2020.0,0,0],[2020.3,-2.5,-1],[2020.6,-2,-1],[2021.0,3.5,0.3],[2021.2,2,0.4],[2021.5,2.5,1],[2022.0,7,2.5],[2022.5,9,4.5],[2022.8,11,6],[2023.0,4,4],[2023.5,2,2],[2024.0,1,0.8],[2024.5,1.5,0.7],[2025.0,1.5,0.6],[2025.5,1.5,0.5],[2026.0,2,0.5],[2026.35,4.5,0.6],[2026.55,3,0.8]],
+uk:[[2020.0,1.5,0],[2020.3,-2.5,-1],[2020.6,0.5,0],[2021.0,0,0],[2021.5,3,1],[2022.0,7,2.5],[2022.5,11,3.5],[2022.8,14,4],[2023.0,8,4.5],[2023.3,9,4],[2023.5,3,3],[2024.0,1,1.5],[2024.5,2,0.5],[2024.8,3.5,0.5],[2025.0,3,0.5],[2025.5,2,0.3],[2026.0,2.5,0.2],[2026.55,2.5,0]]};
+const interp=(d,t)=>{for(let i=1;i<d.length;i++)if(t<=d[i][0]){const [a,ha,ca]=d[i-1],[b,hb,cb]=d[i],f=(t-a)/(b-a);return [ha+f*(hb-ha),ca+f*(cb-ca)]}return [d[d.length-1][1],d[d.length-1][2]]};
+const dec=(s,w,h,d)=>{const m={l:26,r:6,t:8,b:22},x0=2020,x1=2026.6,y0=-7,y1=15;const X=x=>m.l+(x-x0)/(x1-x0)*(w-m.l-m.r),Y=y=>m.t+(y1-y)/(y1-y0)*(h-m.t-m.b);
+[-5,0,5,10,15].forEach(v=>{s.append(el('line',{x1:m.l,x2:w-m.r,y1:Y(v),y2:Y(v),stroke:v===0?'var(--mute)':'var(--rule)'}));s.append(el('text',{x:m.l-5,y:Y(v)+4,'text-anchor':'end',style:'font-size:11px'},v))});
+[[2020,'2020'],[2022,'22'],[2024,'24'],[2026,'26']].forEach(([v,l])=>s.append(el('text',{x:X(v),y:h-5,'text-anchor':'middle',style:'font-size:11px'},l)));
+const step=1/12,bw=Math.max(1.5,(X(x0+step)-X(x0))*0.9),hp=[];
+for(let t=x0;t<=2026.55;t+=step){const [hd,c]=interp(d,t),sh=hd-c,x=X(t);
+s.append(el('rect',{x:x,width:bw,y:Math.min(Y(0),Y(c)),height:Math.abs(Y(c)-Y(0)),fill:'var(--q3)'}));
+const base=(Math.sign(sh)===Math.sign(c))?c:0;s.append(el('rect',{x:x,width:bw,y:Math.min(Y(base),Y(base+sh)),height:Math.abs(Y(base+sh)-Y(base)),fill:'var(--q1)'}));
+hp.push((x+bw/2)+','+Y(hd))}
+s.append(el('polyline',{points:hp.join(' '),fill:'none',stroke:'var(--ink)','stroke-width':1.8}))};
+reg('c-us',(s,w,h)=>dec(s,w,h,infl.us));reg('c-ea',(s,w,h)=>dec(s,w,h,infl.ea));reg('c-uk',(s,w,h)=>dec(s,w,h,infl.uk));
+
+const dv=[['US',3,3,0.3],['Euro area',5,0,0.4],['UK',5,0,0.1]];
+document.getElementById('drv').innerHTML=dv.map(([l,p,lab,e])=>`<div class="row" style="grid-template-columns:6.5em minmax(0,1fr)"><span>${l}</span><div class="trk"><span class="b" style="left:0;width:${pct(p,0,7)}%;background:var(--q2);border-radius:4px 0 0 4px"></span><span class="b" style="left:${pct(p,0,7)}%;width:${pct(lab,0,7)}%;background:var(--q5);border-radius:0"></span><span class="b" style="left:${pct(p+lab,0,7)}%;width:${Math.max(0.8,pct(e,0,7))}%;background:var(--pale);border-radius:0 4px 4px 0"></span></div></div>`).join('');
+
+/* Q4 */
+reg('c-debt',(s,w,h)=>lines(s,w,h,{x0:1886,x1:2026,y0:0,y1:140,r:30,yt:[0,40,80,120],xt:[[1886,'1886'],[1926,'1926'],[1966,'1966'],[2006,'2006'],[2026,'2026']],bands:[[1914,1918,'WWI'],[1929,1933,''],[1939,1945,'WWII'],[2008,2009,'GFC'],[2020,2020.8,'']],series:[{c:'var(--ink)',p:[[1886,32],[1895,26],[1906,22],[1913,15],[1918,40],[1920,55],[1922,48],[1925,58],[1930,50],[1932,70],[1935,58],[1938,55],[1940,60],[1944,120],[1946,130],[1948,100],[1950,80],[1955,60],[1960,50],[1966,40],[1975,33],[1980,40],[1985,55],[1990,60],[1995,65],[2000,62],[2007,60],[2010,75],[2014,78],[2019,82],[2020,98],[2022,90],[2024,92],[2026,94]]}],notes:[[1950,126,'≈130 after WWII','start'],[2018,104,'COVID ≈100','end'],[1975,25,'≈35','middle']]}));
+
+const rq=(y,q)=>y+(q-1)/4;
+reg('c-rr',(s,w,h)=>lines(s,w,h,{x0:2015,x1:2026.3,y0:-2.5,y1:3,r:86,yt:[-2,-1,0,1,2,3],xt:[[2015,'2015'],[2017,'17'],[2019,'19'],[2021,'21'],[2023,'23'],[2025,'25']],series:[
+{n:'UK 2.7',c:'#2f5d9e',p:[[rq(2015,1),-0.5],[rq(2015,3),-0.1],[rq(2016,1),-0.5],[rq(2016,3),-1.2],[rq(2017,1),-0.8],[rq(2018,1),-0.6],[rq(2019,1),-0.8],[rq(2019,4),-1.4],[rq(2020,2),-1.5],[rq(2020,4),-2.0],[rq(2021,2),-1.7],[rq(2021,4),-1.4],[rq(2022,2),0],[rq(2022,4),1.6],[rq(2023,2),1.3],[rq(2023,4),2.3],[rq(2024,2),2.0],[rq(2024,4),1.8],[rq(2025,2),2.4],[rq(2025,4),2.3],[rq(2026,2),2.7]]},
+{n:'US 2.1',c:'var(--q1)',p:[[rq(2015,1),-0.2],[rq(2016,1),-0.5],[rq(2016,4),-1.0],[rq(2017,1),0],[rq(2017,3),-0.1],[rq(2018,1),0.2],[rq(2018,4),0.8],[rq(2019,2),0.3],[rq(2019,4),-0.4],[rq(2020,2),-1.0],[rq(2020,4),-1.5],[rq(2021,2),-1.0],[rq(2021,4),-0.8],[rq(2022,2),0.5],[rq(2022,4),1.5],[rq(2023,2),1.6],[rq(2023,4),2.2],[rq(2024,2),2.0],[rq(2024,4),1.8],[rq(2025,2),2.1],[rq(2025,4),2.0],[rq(2026,2),2.1]]},
+{n:'Euro area 1.5',c:'var(--q2)',p:[[rq(2015,1),-0.5],[rq(2015,3),-0.3],[rq(2016,1),-0.8],[rq(2016,3),-1.3],[rq(2017,1),-0.8],[rq(2018,1),-0.7],[rq(2018,4),-0.5],[rq(2019,2),-1.0],[rq(2019,4),-1.6],[rq(2020,2),-1.5],[rq(2020,4),-1.8],[rq(2021,2),-1.5],[rq(2021,4),-1.6],[rq(2022,2),0],[rq(2022,4),1.0],[rq(2023,2),1.2],[rq(2023,4),1.4],[rq(2024,2),1.0],[rq(2024,4),1.1],[rq(2025,2),1.1],[rq(2025,4),1.3],[rq(2026,2),1.5]]},
+{n:'Japan 0.8',c:'var(--q5)',p:[[rq(2015,1),-1.2],[rq(2016,1),-1.4],[rq(2017,1),-1.3],[rq(2018,1),-1.2],[rq(2019,1),-1.2],[rq(2019,4),-1.0],[rq(2020,2),-0.8],[rq(2020,4),-0.7],[rq(2021,2),-1.0],[rq(2021,4),-0.7],[rq(2022,2),-0.7],[rq(2022,4),-0.7],[rq(2023,2),-0.7],[rq(2023,4),-0.6],[rq(2024,2),-0.6],[rq(2024,4),-0.4],[rq(2025,2),-0.2],[rq(2025,4),0.1],[rq(2026,2),0.8]]}]}));
+
+const pb=[['China',-3.1,-6.5,-7.0,-1.1],['US',-2.7,-5.8,-4.7,-2.7],['Germany',2.1,-2.3,-3.4,-1.4],['France',-1.4,-4.4,-2.8,0.3],['India',-2.4,-4.0,-2.3,-3.2],['UK',-1.4,-4.7,-1.5,-1.0],['Brazil',-1.1,-1.2,-0.3,3.4],['Italy',1.4,-3.1,0.9,1.8]];
+reg('c-pb',(s,w,h)=>{const m={l:30,r:6,t:10,b:26},y0=-8,y1=4,Y=y=>m.t+(y1-y)/(y1-y0)*(h-m.t-m.b),gw=(w-m.l-m.r)/pb.length,bw=Math.min(18,gw*0.2);
+[-8,-6,-4,-2,0,2,4].forEach(v=>{s.append(el('line',{x1:m.l,x2:w-m.r,y1:Y(v),y2:Y(v),stroke:v===0?'var(--mute)':'var(--rule)','stroke-width':v===0?1.4:1}));s.append(el('text',{x:m.l-5,y:Y(v)+4,'text-anchor':'end'},v))});
+pb.forEach(([n,a,b,c,d],i)=>{const cx=m.l+gw*i+gw/2;[[a,'#2f5d9e'],[b,'var(--q1)'],[c,'var(--q2)']].forEach(([v,col],j)=>{const x=cx+(j-1.5)*bw-2+j*2;s.append(el('rect',{x:x,width:bw,y:Math.min(Y(0),Y(v)),height:Math.abs(Y(v)-Y(0)),fill:col}))});
+const sq=Math.max(8,bw*0.8),xs=cx+1.5*bw+4;s.append(el('rect',{x:xs-sq/2+2,y:Y(d)-sq/2,width:sq,height:sq,fill:'var(--ink)'}));
+const yb=cx+0.5*bw+2;if(c<d)s.append(el('line',{x1:xs+2,x2:xs+2,y1:Y(c),y2:Y(d)+sq/2,stroke:'var(--ink)','stroke-dasharray':'2 3'}));
+s.append(el('text',{x:cx,y:h-8,'text-anchor':'middle',class:'k'},n))})});
+
+const rf=[['US',30.8,'6'],['Japan',24.6,'9.5'],['Italy',16.8,'7'],['France',14.2,'8.5'],['UK',8.7,'13.5'],['Germany',5.5,'7.5']];
+document.getElementById('refi').innerHTML=rf.map(([l,v,m])=>`<div class="row"><span>${l} <span class="mute" style="font-size:13px">(≈${m} y)</span></span><div class="trk"><span class="b" style="left:0;width:${pct(v,0,32)}%;background:var(--ink)"></span></div><span class="v">${v}</span></div>`).join('');
+
+/* Q5 */
+const ac=[['China',[['Lost: exports to the US',-3.3],['Gained: exports elsewhere',4.7]]],['US',[['Lost: exports to China',-1.7],['Gained: exports elsewhere',2.6]]]];
+document.getElementById('acct').innerHTML=ac.map(([c,rows])=>`<p style="font-weight:800;margin:4px 0 0">${c}</p>`+rows.map(([l,v])=>{const lo=-5,hi=5,z=pct(0,lo,hi),x=pct(v,lo,hi);return `<div class="row" style="grid-template-columns:11em minmax(0,1fr) 3.4em"><span>${l}</span><div class="trk"><span class="b" style="left:${Math.min(z,x)}%;width:${Math.abs(x-z)}%;background:${v<0?'var(--q1)':'var(--q5)'}"></span><span class="z" style="left:${z}%"></span></div><span class="v">${v>0?'+':''}${v}</span></div>`}).join('')+`<div class="row" style="grid-template-columns:11em minmax(0,1fr) 3.4em"><span><b>Total exports</b></span><span class="mute" style="font-size:14px">within about ±1 pp of trend</span><span></span></div>`).join('');
+
+const rd=[['China',52,39],['US',17,7]];
+document.getElementById('redir').innerHTML=rd.map(([l,a,b])=>`<div class="row" style="grid-template-columns:4em minmax(0,1fr)"><span style="font-weight:800">${l}</span><div style="display:grid;gap:4px"><div class="trk" style="height:26px"><span class="b" style="left:0;width:${a}%;background:color-mix(in srgb,var(--q5) 35%,transparent);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;font-weight:800">${a}</span></div><div class="trk" style="height:26px"><span class="b" style="left:0;width:${b}%;background:var(--q5);display:flex;align-items:center;justify-content:flex-end;padding-right:6px;color:#fff;font-weight:800;min-width:30px">${b}</span></div></div></div>`).join('');
+
+/* takeaways */
+const fe=[[2009,-3.6,'Global Financial Crisis'],[2010,2.0,'Post-GFC policy response'],[2011,-0.38],[2012,-0.82,'Euro zone crisis'],[2013,-0.34,'Taper tantrum'],[2014,-0.16],[2015,-0.65,'Commodity price collapse'],[2016,-0.35,'Brexit, uncertainty'],[2017,0.3,'Global trade rebound'],[2018,-0.1],[2019,-0.86,'China–US trade tensions'],[2020,-6.5,'COVID-19'],[2021,0.87,'Global fiscal stimulus'],[2022,-1.41,"Russia's invasion of Ukraine"],[2023,0.67,'Global monetary policy tightening'],[2024,0.4],[2025,0.27,'Tariffs']];
+reg('c-fe',(s,w,h)=>{const m={l:30,r:6,t:22,b:22},y0=-2,y1=1.2,Y=y=>m.t+(y1-y)/(y1-y0)*(h-m.t-m.b),gw=(w-m.l-m.r)/fe.length,bw=gw*0.7;
+[-2,-1.5,-1,-0.5,0,0.5,1].forEach(v=>{s.append(el('line',{x1:m.l,x2:w-m.r,y1:Y(v),y2:Y(v),stroke:v===0?'var(--mute)':'var(--rule)'}));s.append(el('text',{x:m.l-5,y:Y(v)+4,'text-anchor':'end',style:'font-size:11px'},v))});
+fe.forEach(([yr,v],i)=>{const x=m.l+gw*i+(gw-bw)/2,vc=Math.max(y0+0.15,Math.min(y1-0.15,v)),cut=vc!==v;
+const r=el('rect',{x:x,width:bw,y:Math.min(Y(0),Y(vc)),height:Math.abs(Y(vc)-Y(0)),fill:v<0?'var(--q1)':'var(--q3)'});r.append(el('title',{},`${yr}: ${v>0?'+':''}${v}`));s.append(r);
+if(cut)s.append(el('text',{x:v<0?x+bw+3:x+bw/2,y:v<0?Y(vc)-2:Y(vc)-6,'text-anchor':v<0?'start':'middle',class:'k',style:'font-size:12px;font-weight:800'},(v>0?'+':'')+v.toFixed(1)));
+if(yr%2===1||yr===2020)s.append(el('text',{x:x+bw/2,y:h-6,'text-anchor':'middle',style:'font-size:11px'},yr===2009?'2009':"'"+String(yr).slice(2)))})});
+document.getElementById('evts').innerHTML=fe.filter(e=>e[2]).map(([y,v,l])=>`<li><b style="color:${v<0?'var(--q1)':'var(--q3)'}">${y}</b> ${l}</li>`).join('');
+
+const sc=[['A Strong payoffs',0.6,'var(--q3)'],['B Capacity constraints',0.2,'var(--q2)'],['C Market correction',-1.1,'var(--q1)'],['A/B long run',1.0,'var(--q3)']];
+document.getElementById('scen').innerHTML=sc.map(([l,v,c])=>{const lo=-1.2,hi=1.2,z=pct(0,lo,hi),x=pct(v,lo,hi);
+return `<div class="row" style="grid-template-columns:10.5em minmax(0,1fr) 3.6em"><span>${l}</span><div class="trk"><span class="b" style="left:${Math.min(z,x)}%;width:${Math.abs(x-z)}%;background:${c}"></span><span class="z" style="left:${z}%"></span></div><span class="v">${l.includes('long')?'≈':''}${v>0?'+':''}${v.toFixed(1)}</span></div>`}).join('');
+
+const sb=[['Emerging markets',25],['Low-income',45]];
+document.getElementById('sbn').innerHTML=sb.map(([l,v])=>`<div class="row" style="grid-template-columns:9em minmax(0,1fr) 3.6em"><span>${l}</span><div class="trk" style="height:28px"><span class="b" style="left:0;width:${pct(v,0,50)}%;background:var(--q1)"></span></div><span class="v">+${v}%</span></div>`).join('');
+
+/* navigation */
+const Q=['q1','q2','q3','q4','q5'];
+const show=q=>{if(!Q.includes(q))q='q1';
+document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===q));
+document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.q===q));
+document.querySelectorAll('.map .st').forEach(s=>s.classList.toggle('on',s.dataset.q===q));
+requestAnimationFrame(()=>charts.forEach(f=>f()))};
+const go=q=>{show(q);try{history.replaceState(null,'','#'+q)}catch(e){}document.getElementById('qs').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.querySelectorAll('.map .st,.list button').forEach(n=>{n.addEventListener('click',()=>go(n.dataset.q));n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(n.dataset.q)}})});
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{show(b.dataset.q);try{history.replaceState(null,'','#'+b.dataset.q)}catch(e){}}));
+const fromHash=()=>{const h=location.hash.slice(1);if(Q.includes(h))show(h)};
+addEventListener('hashchange',fromHash);fromHash();
+addEventListener('beforeprint',()=>{document.querySelectorAll('.panel').forEach(p=>p.style.display='block');charts.forEach(f=>f())});
+addEventListener('afterprint',()=>{document.querySelectorAll('.panel').forEach(p=>p.style.display='');charts.forEach(f=>f())});
+}
+</script>
+</body>
+</html>
